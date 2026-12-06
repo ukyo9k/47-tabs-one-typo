@@ -6,6 +6,7 @@ Writes one line: the funniest reason an AI agent gives for opening
 
 Pure standard library, no network, deterministic: every run writes
 the exact same bytes to /output/entry.txt.
+# Tab 46 did the diagnosing; the other 46 just watched.
 """
 
 import os
